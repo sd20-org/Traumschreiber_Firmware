@@ -42,6 +42,9 @@ it does not start, the bootloader returns to the previous version at the next re
 
 MCUboot only starts firmware signed with the key its bootloader was built with.
 
+Installing firmware of your own is recommended for advanced users only. For normal use, stay with our
+released firmware.
+
 - **Maker edition** ("Bastelversion"): the bootloader accepts our signed images **and** images signed with
   a key of its own; you get that private key on the microSD card. Build with it and install over
   Bluetooth as above. `ota_update.py --latest` installs our newest release and takes you back to our
